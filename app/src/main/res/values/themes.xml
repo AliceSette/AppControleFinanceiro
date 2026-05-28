@@ -1,0 +1,32 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+
+    <style
+        name="Base.Theme.Brunoprojeto2bim"
+        parent="Theme.Material3.DayNight.NoActionBar" />
+
+    <style
+        name="Theme.Brunoprojeto2bim"
+        parent="Base.Theme.Brunoprojeto2bim" />
+
+
+
+    <style
+        name="Theme.BrunoProjeto2Bim.Splash"
+        parent="Theme.SplashScreen">
+
+        <item name="windowSplashScreenBackground">
+            #FFF8F3
+        </item>
+
+        <item name="windowSplashScreenAnimatedIcon">
+            @drawable/iconporquinho2
+        </item>
+
+        <item name="postSplashScreenTheme">
+            @style/Theme.Brunoprojeto2bim
+        </item>
+
+    </style>
+
+</resources>
